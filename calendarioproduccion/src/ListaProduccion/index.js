@@ -1,1 +1,1 @@
-export { default } from '../pages/MaquilaView.jsx'
+// export { default } from '../pages/MaquilaView.jsx'
